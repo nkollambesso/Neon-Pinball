@@ -1,0 +1,17 @@
+NEON PINBALL - application Windows (64 bits)
+
+LANCER LE JEU
+1. Decompresser tout le dossier (ne pas lancer depuis l'apercu du zip).
+2. Double-cliquer sur "Neon Pinball.exe".
+
+Si Windows affiche "Windows a protege votre ordinateur" : l'application n'est pas signee numeriquement.
+Cliquer sur "Informations complementaires", puis "Executer quand meme".
+
+COMMANDES
+- Souris / ecran tactile : maintenir la moitie gauche ou droite de la fenetre = palettes.
+- Zone "Lancer" (en bas a droite) : maintenir puis relacher pour lancer la bille.
+- Clavier : fleches gauche/droite (ou Z / M) = palettes, Espace = lancer, N = secouer, P = pause, F11 = plein ecran.
+- Boutons du haut : Pause, Secouer, Son, Plateau (5 galaxies).
+
+Les sons du dossier resources/app/sons sont ceux de ton paquet d'origine (usage personnel).
+Le code du jeu est lisible dans resources/app (index.html, main.js).

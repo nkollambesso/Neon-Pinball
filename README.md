@@ -39,4 +39,4 @@ Pour changer l'affectation, modifier la constante SONS au début du script de in
 | over (fin de partie) | sound827.wav, sound1.wav, sound7.wav, sound30.wav, sound181.wav, sound25.wav, sound3.wav, sound42.wav |
 | start (début de partie) | sound36.wav, sound43.wav, sound39.wav, sound68.wav, sound563.wav, sound560.wav, sound57.wav, sound735.wav |
 
-Les sons restent la propriété de leur auteur d'origine (Microsoft) : usage personnel ou scolaire ; ne pas publier en ligne sans autorisation.
+Les sons sont des creations originale de BITOUMOU MENDOMO FRED-YVAN
